@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/repositories"
-	"github.com/vertikon/mcp-hulk/internal/mcp/generators"
+	"github.com/vertikon/mcp-market-intelligence-hub/internal/domain/repositories"
+	"github.com/vertikon/mcp-market-intelligence-hub/internal/mcp/generators"
 )
 
 // MCPFacade provides a simplified interface for MCP operations

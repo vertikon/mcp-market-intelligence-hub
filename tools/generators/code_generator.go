@@ -8,7 +8,7 @@ import (
 	"strings"
 	"text/template"
 
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-market-intelligence-hub/pkg/logger"
 	"go.uber.org/zap"
 )
 
